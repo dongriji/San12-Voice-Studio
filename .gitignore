@@ -1,0 +1,31 @@
+# 运行时数据：本机路径、用户改动登记、试听缓存、备份、导出的武将表
+# 这些是每台机器各自生成的，绝不入库（工具会在首次运行时自动重建）
+data/
+
+# 构建产物与二进制（编译好的 exe 走 GitHub Releases）
+build/
+dist/
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 日志、临时与备份
+*.log
+*.bak
+*.bak_*
+.env
+.env.*
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
